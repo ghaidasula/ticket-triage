@@ -37,5 +37,9 @@ for ticket in tickets:
         category_score = category_score + 1
     if ai_priority == ticket["priority"].lower():
         priority_score = priority_score + 1
+    if ai_category != ticket["category"].lower():
+        print("  Wrong category. AI:", ai_category, "| Mine:", ticket["category"])
+    if ai_priority != ticket["priority"].lower():
+        print("  Wrong category. AI:", ai_priority, "| Mine:", ticket["priority"])
 print("Category:", category_score, "of", len(tickets))
-print("Priority:", priority_score, "of", len(tickets))
+print("Priority:", priority_score, "of", len(tickets)) 

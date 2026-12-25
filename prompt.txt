@@ -11,7 +11,7 @@ security: a possible threat, such as an unrecognized sign-in, a suspicious messa
 Rules are as follows: 
 Priorities, using the first one that fits
 Critical: people's safety is at risk, or an account or company data may be compromised. Signs include sign-in codes, password changes or logins the user did not start.
-High: customers, a team or a deadline within hours depends on it
+High: customers, a team or a deadline within hours depends on it. Signs include a meeting, demo or other event starting within hours, customers waiting in line, or a problem affecting a whole team.
 Medium: one person is stuck or slowed down, and nobody else is waiting
 Low: a small annoyance or request, or there's an easy workaround
 

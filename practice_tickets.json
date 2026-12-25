@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "I forgot my password and can't sign in to my laptop.",
+    "category": "access",
+    "priority": "Medium"
+  },
+  {
+    "id": 2,
+    "text": "Excel closes by itself every time I open the budget file.",
+    "category": "software",
+    "priority": "Medium"
+  },
+  {
+    "id": 3,
+    "text": "The Wi-Fi in the conference room keeps dropping. Our whole team is in there.",
+    "category": "network",
+    "priority": "High"
+  },
+  {
+    "id": 4,
+    "text": "I got a text with a sign-in code, but I wasn't signing in to anything. Should I ignore it?",
+    "category": "security",
+    "priority": "Critical"
+  },
+  {
+    "id": 5,
+    "text": "Nobody at the front desk can get online, and there's a line of customers.",
+    "category": "network",
+    "priority": "High"
+  },
+  {
+    "id": 6,
+    "text": "URGENT!!! My mouse is a little slow and it's driving me crazy.",
+    "category": "hardware",
+    "priority": "Low"
+  },
+  {
+    "id": 7,
+    "text": "I can't open the payroll folder anymore. I switched teams on Monday.",
+    "category": "access",
+    "priority": "Medium"
+  },
+  {
+    "id": 8,
+    "text": "My laptop got wet. It still turns on, but I have a client demo in an hour.",
+    "category": "hardware",
+    "priority": "High"
+  },
+  {
+    "id": 9,
+    "text": "Can you install this free PDF app for me? I found it online.",
+    "category": "security",
+    "priority": "Low"
+  },
+  {
+    "id": 10,
+    "text": "The printer on the 2nd floor says it's out of toner. We can use the one on 3 for now.",
+    "category": "hardware",
+    "priority": "Low"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "text": "I am connected to the wifi but there is no connection.",
+    "category": "network",
+    "priority": "Medium",
+    "reason": "only one person is affected"
+  },
+  {
+    "id": 2,
+    "text": "Meeting in an hour and the icloud shared folder permissions have been changed",
+    "category": "access",
+    "priority": "Medium",
+    "reason": "only one member is affected"
+  },
+  {
+    "id": 3,
+    "text": "I have been typing and noticed i have been having sticky keys preventing me from responding promptly to customers",
+    "category": "hardware",
+    "priority": "High",
+    "reason": "easy workaround but customers awaiting"
+  },
+  {
+    "id": 4,
+    "text": "I received an email of an unrecognized device signing in, i think my password has been changed since i can't get in",
+    "category": "security",
+    "priority": "Critical",
+    "reason": "unauthorized account access"
+  },
+  {
+    "id": 5,
+    "text": "Desktop went out after visiting a random site",
+    "category": "security",
+    "priority": "Critical",
+    "reason": "could put company data in danger by giving someone unauthorized access"
+  },
+  {
+    "id": 6,
+    "text": "I am downloading an app through Chrome and my computer is getting laggy and glitchy is this normal?",
+    "category": "software",
+    "priority": "Medium",
+    "reason": "one person is affected"
+  },
+  {
+    "id": 7,
+    "text": "I am preparing to present a team meeting in an hour by connecting to the projector, it is not connecting",
+    "category": "hardware",
+    "priority": "High",
+    "reason": "team depends on this presentation"
+  },
+  {
+    "id": 8,
+    "text": "I keep getting these really annoying pop ups on my desktop!!! HELP",
+    "category": "software",
+    "priority": "Medium",
+    "reason": "one person affected"
+  },
+  {
+    "id": 9,
+    "text": "My backup is failing and i do not understand why",
+    "category": "network",
+    "priority": "Medium",
+    "reason": "one person affected"
+  },
+  {
+    "id": 10,
+    "text": "I was working on my cloud file and the connection went out and my changes are lost",
+    "category": "network",
+    "priority": "Medium",
+    "reason": "one person affected"
+  },
+  {
+    "id": 11,
+    "text": "Hi I just received an email to change my password. Can I skip it this time?",
+    "category": "security",
+    "priority": "Medium",
+    "reason": "one person, and the email needs to be checked first"
+  },
+  {
+    "id": 12,
+    "text": "Hi, I think i accidentally wiped my drive, do not know what to do since it has very important customer information that was not saved on cloud",
+    "category": "security",
+    "priority": "Critical",
+    "reason": "important customer data may be lost"
+  },
+  {
+    "id": 13,
+    "text": "I am having trouble logging into our work website",
+    "category": "network",
+    "priority": "Medium",
+    "reason": "one person"
+  },
+  {
+    "id": 14,
+    "text": "I am having extremely slow internet connection takes a while to get anything done",
+    "category": "network",
+    "priority": "Medium",
+    "reason": "one person"
+  },
+  {
+    "id": 15,
+    "text": "The team has been sending out documents to get printed to multiple printers and none seem to be printing, customers are waiting!!",
+    "category": "hardware",
+    "priority": "High",
+    "reason": "customers awaiting documents"
+  },
+  {
+    "id": 16,
+    "text": "Clients deadline is in 3 hours, we lost our access to their DB",
+    "category": "access",
+    "priority": "High",
+    "reason": "deadline approaching"
+  },
+  {
+    "id": 17,
+    "text": "I am having trouble finding my cursor on the screen",
+    "category": "access",
+    "priority": "Low",
+    "reason": "small workaround"
+  },
+  {
+    "id": 18,
+    "text": "I cant access my .plg file please help",
+    "category": "access",
+    "priority": "Low",
+    "reason": "difficulty with file type"
+  },
+  {
+    "id": 19,
+    "text": "I can not access new features like the rest of the team",
+    "category": "software",
+    "priority": "Low",
+    "reason": "new features may require an update"
+  },
+  {
+    "id": 20,
+    "text": "Need to stop my software from crashing I meet with the head of finance soon to discuss goals",
+    "category": "software",
+    "priority": "High",
+    "reason": "important meeting depends on this"
+  }
+]

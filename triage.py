@@ -23,7 +23,19 @@ with open("practice_tickets.json") as file:
 with open("prompt.txt") as file:
     rules = file.read()
 
+category_score = 0
+priority_score = 0
+
 for ticket in tickets:
     full_prompt = rules + "\n\nTicket: " + ticket["text"]
     answer = ask_ai(full_prompt)
-    print(ticket["id"], answer)
+    lines = answer.splitlines()
+    ai_category = lines[0].split(":")[1].strip().lower()
+    ai_priority = lines[1].split(":")[1].strip().lower()
+    print(ticket["id"], ai_category, ai_priority)
+    if ai_category == ticket["category"].lower():
+        category_score = category_score + 1
+    if ai_priority == ticket["priority"].lower():
+        priority_score = priority_score + 1
+print("Category:", category_score, "of", len(tickets))
+print("Priority:", priority_score, "of", len(tickets))

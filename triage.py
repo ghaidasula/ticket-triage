@@ -33,6 +33,10 @@ for ticket in tickets:
     ai_category = lines[0].split(":")[1].strip().lower()
     ai_priority = lines[1].split(":")[1].strip().lower()
     print(ticket["id"], ai_category, ai_priority)
+    question = lines[3]
+    print(" ", question)
+    if  "password" in question.lower() or "credential" in question.lower():
+        print("  NEEDS REVIEW: may ask for private information")
     if ai_category == ticket["category"].lower():
         category_score = category_score + 1
     if ai_priority == ticket["priority"].lower():
@@ -40,6 +44,6 @@ for ticket in tickets:
     if ai_category != ticket["category"].lower():
         print("  Wrong category. AI:", ai_category, "| Mine:", ticket["category"])
     if ai_priority != ticket["priority"].lower():
-        print("  Wrong category. AI:", ai_priority, "| Mine:", ticket["priority"])
+        print("  Wrong priority. AI:", ai_priority, "| Mine:", ticket["priority"])
 print("Category:", category_score, "of", len(tickets))
-print("Priority:", priority_score, "of", len(tickets)) 
+print("Priority:", priority_score, "of", len(tickets))

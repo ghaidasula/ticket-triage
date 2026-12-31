@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "text": "I am connected to the wifi but there is no connection.",
+    "my_category": "network",
+    "my_priority": "Medium",
+    "ai_answer": "Category: network\nPriority: Medium\nReason: The user is connected to the Wi-Fi but is experiencing no internet connection.\nQuestion: Can you try restarting your router or modem to see if that resolves the issue?"
+  },
+  {
+    "id": 2,
+    "text": "Meeting in an hour and the icloud shared folder permissions have been changed",
+    "my_category": "access",
+    "my_priority": "High",
+    "ai_answer": "Category: access\nPriority: High\nReason: The user's access to the shared iCloud folder is being blocked due to a permission change.\nQuestion: Can you confirm if you are the owner of the shared folder and if you have tried resetting the permissions?"
+  },
+  {
+    "id": 3,
+    "text": "I have been typing and noticed i have been having sticky keys preventing me from responding promptly to customers",
+    "my_category": "hardware",
+    "my_priority": "High",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The user is experiencing a problem with a specific application (typing) that is slowing them down.\nQuestion: Can you tell me what operating system and version of the software you are currently using?"
+  },
+  {
+    "id": 4,
+    "text": "I received an email of an unrecognized device signing in, i think my password has been changed since i can't get in",
+    "my_category": "security",
+    "my_priority": "Critical",
+    "ai_answer": "Category: security\nPriority: Critical\nReason: The user suspects their password has been compromised, which could lead to unauthorized access to their account.\nQuestion: Can you confirm if you have recently received any suspicious emails or notifications?"
+  },
+  {
+    "id": 5,
+    "text": "Desktop went out after visiting a random site",
+    "my_category": "security",
+    "my_priority": "Critical",
+    "ai_answer": "Category: hardware\nPriority: Medium\nReason: The desktop stopped working after visiting a random site, but it's unclear if the issue is related to the site or the device.\nQuestion: Can you tell me what type of device you're using and what operating system it's running?"
+  },
+  {
+    "id": 6,
+    "text": "I am downloading an app through Chrome and my computer is getting laggy and glitchy is this normal?",
+    "my_category": "software",
+    "my_priority": "Medium",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The symptoms suggest a performance issue, but it's not a critical or high-priority issue.\nQuestion: Can you tell me what app you're trying to download and if you've tried closing other resource-intensive programs while downloading?"
+  },
+  {
+    "id": 7,
+    "text": "I am preparing to present a team meeting in an hour by connecting to the projector, it is not connecting",
+    "my_category": "hardware",
+    "my_priority": "High",
+    "ai_answer": "Category: network\nPriority: High\nReason: The connection to the projector is not working, which is critical for the upcoming team meeting.\nQuestion: Can you confirm if the projector is turned on and if there are any error messages displayed on the screen?"
+  },
+  {
+    "id": 8,
+    "text": "I keep getting these really annoying pop ups on my desktop!!! HELP",
+    "my_category": "software",
+    "my_priority": "Medium",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The pop-ups are likely a software issue, but they may not be critical to the user's work.\nQuestion: Can you tell me what type of pop-ups you're seeing (e.g. ads, notifications, error messages)?"
+  },
+  {
+    "id": 9,
+    "text": "My backup is failing and i do not understand why",
+    "my_category": "network",
+    "my_priority": "Medium",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The user is experiencing a backup issue, but it's not clear if it's causing any significant impact on their work.\nQuestion: Can you tell me what type of backup software you're using and what error message you're seeing?"
+  },
+  {
+    "id": 10,
+    "text": "I was working on my cloud file and the connection went out and my changes are lost",
+    "my_category": "network",
+    "my_priority": "Medium",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The user's unsaved changes to a cloud file were lost due to a disconnection.\nQuestion: Can you confirm if you were working on a specific file or project when the connection went out?"
+  },
+  {
+    "id": 11,
+    "text": "Hi I just received an email to change my password. Can I skip it this time?",
+    "my_category": "security",
+    "my_priority": "Medium",
+    "ai_answer": "Category: access\nPriority: Low\nReason: The user is being prompted to change their password, but they are not experiencing any issues with access.\nQuestion: What is the reason for the password change notification?"
+  },
+  {
+    "id": 12,
+    "text": "Hi, I think i accidentally wiped my drive, do not know what to do since it has very important customer information that was not saved on cloud",
+    "my_category": "security",
+    "my_priority": "Critical",
+    "ai_answer": "Category: access\nPriority: Critical\nReason: The user is concerned about losing important customer information.\nQuestion: Can you confirm if you have any backups of the data or if you have access to a recovery method?"
+  },
+  {
+    "id": 13,
+    "text": "I am having trouble logging into our work website",
+    "my_category": "network",
+    "my_priority": "Medium",
+    "ai_answer": "Category: access\nPriority: Medium\nReason: The user is unable to access the work website, but the connection is working.\nQuestion: Can you confirm if you have tried resetting your password or contacting your IT department for assistance?"
+  },
+  {
+    "id": 14,
+    "text": "I am having extremely slow internet connection takes a while to get anything done",
+    "my_category": "network",
+    "my_priority": "Medium",
+    "ai_answer": "Category: network\nPriority: Medium\nReason: The internet connection is taking longer than usual to load files and perform tasks.\nQuestion: Can you tell me if you're experiencing this issue on all devices connected to the network?"
+  },
+  {
+    "id": 15,
+    "text": "The team has been sending out documents to get printed to multiple printers and none seem to be printing, customers are waiting!!",
+    "my_category": "hardware",
+    "my_priority": "High",
+    "ai_answer": "Category: network\nPriority: High\nReason: The team's ability to send and print documents is being impacted, affecting a deadline within hours.\nQuestion: What is the current status of the printers and have you tried restarting them or checking for any error messages?"
+  },
+  {
+    "id": 16,
+    "text": "Clients deadline is in 3 hours, we lost our access to their DB",
+    "my_category": "access",
+    "my_priority": "High",
+    "ai_answer": "Category: access\nPriority: High\nReason: The user's team has a deadline to meet within the next 3 hours and is unable to access the database.\nQuestion: Can you confirm if the database is the only resource that needs to be accessed for the deadline?"
+  },
+  {
+    "id": 17,
+    "text": "I am having trouble finding my cursor on the screen",
+    "my_category": "software",
+    "my_priority": "Low",
+    "ai_answer": "Category: software\nPriority: Medium\nReason: The cursor is not appearing on the screen, which is causing a minor inconvenience.\nQuestion: Can you tell me what operating system and browser you are currently using?"
+  },
+  {
+    "id": 18,
+    "text": "I cant access my .plg file please help",
+    "my_category": "access",
+    "my_priority": "Low",
+    "ai_answer": "Category: access\nPriority: Medium\nReason: The user is unable to access a specific file on their system.\nQuestion: Can you confirm if you are trying to access the file directly or if you are experiencing issues with a specific application?"
+  },
+  {
+    "id": 19,
+    "text": "I can not access new features like the rest of the team",
+    "my_category": "software",
+    "my_priority": "Low",
+    "ai_answer": "Category: access\nPriority: Medium\nReason: The user is unable to access new features, but it's not clear if it's a permissions issue or a broader problem.\nQuestion: Can you confirm if you're trying to access a specific feature or if you're unable to access any features at all?"
+  },
+  {
+    "id": 20,
+    "text": "Need to stop my software from crashing I meet with the head of finance soon to discuss goals",
+    "my_category": "software",
+    "my_priority": "High",
+    "ai_answer": "Category: software\nPriority: High\nReason: The software crash is affecting a critical meeting with the head of finance within hours.\nQuestion: Can you confirm the software is a critical tool for the meeting and what is the expected outcome if it crashes?"
+  }
+]
